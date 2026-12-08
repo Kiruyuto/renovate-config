@@ -17,12 +17,13 @@ Add `"github>kiruyuto/renovate-config"` to `extends` array in your `renovate.jso
 
 ### How to configure it further?
 You can override any of the [settings](https://docs.renovatebot.com/configuration-options/) in this configuration by adding them to your `renovate.json` file.  
-For example, to change the conventional commits `scope` and use `dependencies` instead of `deps`, you can add the following to your `renovate.json` file, below the `extends` section:
-```jsonc
+Dependency updates use an unscoped prefix, for example `build: Update Node.js to v24.23.0`. To use `build(dependencies):` in your repository, set `semanticCommitScope` in `renovate.json`.
+
+```json
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [ "github>kiruyuto/renovate-config" ], // Please note this has default scope of "deps"
-  "semanticCommitScope": "dependencies" // This will override commit scope to "dependencies"
+  "extends": [ "github>kiruyuto/renovate-config" ],
+  "semanticCommitScope": "dependencies"
 }
 ```
 

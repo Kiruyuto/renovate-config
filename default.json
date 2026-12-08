@@ -40,7 +40,7 @@
   "dependencyDashboardFooter": "<h6>Renovate extends from Kiruyuto's default configuration. You can see all settings <a href=\"https://github.com/Kiruyuto/renovate-config/blob/master/default.json\">here</a></h6>\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository",
   "commitMessageLowerCase": "never",
   "semanticCommits": "enabled",
-  "semanticCommitScope": "dependencies",
+  "semanticCommitScope": null,
   "rebaseWhen": "behind-base-branch",
   "baseBranchPatterns": [
     "$default"
@@ -84,11 +84,11 @@
   },
   "packageRules": [
     {
-      "description": "Always use 'chore' for semantic commit type",
+      "description": "Always use 'build' for semantic commit type",
       "matchFileNames": [
         "**/*"
       ],
-      "semanticCommitType": "chore"
+      "semanticCommitType": "build"
     },
     {
       "description": "Preserve platform versions when updating target frameworks (net8.0-windows8.0 -> net9.0-windows8.0)",
